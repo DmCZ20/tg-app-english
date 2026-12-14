@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f7f4" />
+  <title>Wordwise — English practice</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Wordwise home"><span class="brand-mark">w.</span><span>wordwise</span></a>
+      <div class="header-actions">
+        <span class="level-pill">B1 · INTERMEDIATE</span>
+        <button class="language-toggle" id="languageToggle" aria-label="Switch language">RU / EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome" id="home">
+        <div><p class="eyebrow" data-i18n="welcomeEyebrow">ВАША ЕЖЕДНЕВНАЯ ПРАКТИКА</p><h1 data-i18n="welcomeTitle">Английский, шаг за шагом.</h1><p class="welcome-copy" data-i18n="welcomeCopy">Короткие уроки для уверенного уровня B1.</p></div>
+        <div class="streak"><span class="streak-number" id="streakNumber">0</span><span data-i18n="dayStreak">дней подряд</span><span class="streak-spark">✳</span></div>
+      </section>
+
+      <nav class="tabs" aria-label="Разделы приложения">
+        <button class="tab active" data-tab="read" data-i18n="tabRead">Чтение и письмо</button>
+        <button class="tab" data-tab="listen" data-i18n="tabListen">Аудирование</button>
+        <button class="tab" data-tab="reference" data-i18n="tabReference">Шпаргалки</button>
+        <button class="tab" data-tab="progress" data-i18n="tabProgress">Прогресс и слова</button>
+      </nav>
+
+      <section class="panel active" id="panel-read">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="readEyebrow">READ · WRITE</p><h2 data-i18n="readHeading">Чтение и письмо</h2></div><span class="lesson-count" id="lessonCount">01 / 03</span></div>
+        <div class="lesson-layout">
+          <aside class="lesson-list" id="readingLessons"></aside>
+          <article class="lesson-card" id="readingContent"></article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-listen">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="listenEyebrow">LISTEN · UNDERSTAND</p><h2 data-i18n="listenHeading">Тренировка слуха</h2></div><span class="duration">5–8 MIN</span></div>
+        <div class="listen-layout"><aside class="lesson-list" id="listeningLessons"></aside><article class="lesson-card listening-card" id="listeningContent"></article></div>
+      </section>
+
+      <section class="panel" id="panel-reference">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="referenceEyebrow">KEEP IT HANDY</p><h2 data-i18n="referenceHeading">Шпаргалки</h2></div><label class="import-button" for="lessonFile" data-i18n="importLesson">+ Добавить урок</label><input id="lessonFile" type="file" accept=".json,application/json" hidden /></div>
+        <div class="reference-grid" id="referenceGrid"></div>
+        <div class="import-note" data-i18n="importNote">Загружайте уроки в формате JSON по шаблону из папки проекта.</div>
+      </section>
+
+      <section class="panel" id="panel-progress">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="progressEyebrow">YOUR LEARNING, AT A GLANCE</p><h2 data-i18n="progressHeading">Прогресс и слова</h2></div><button class="text-button" id="exportWords" data-i18n="exportWords">Экспорт слов ↓</button></div>
+        <div class="stats-grid"><div class="stat-card"><span data-i18n="lessonsDone">Уроков завершено</span><strong id="completedStat">0</strong></div><div class="stat-card"><span data-i18n="wordsSaved">Слов в словаре</span><strong id="wordsStat">0</strong></div><div class="stat-card"><span data-i18n="weeklyGoal">Цель на неделю</span><strong>3<span class="stat-unit" data-i18n="lessonsUnit">урока</span></strong></div></div>
+        <div class="vocab-heading"><div><h3 data-i18n="vocabTitle">Мой словарь</h3><p data-i18n="vocabCopy">Сохраняйте слова во время занятий и возвращайтесь к ним.</p></div><button class="text-button" id="reviewWords" data-i18n="reviewWords">Повторить слова →</button></div>
+        <div class="vocab-list" id="vocabList"></div>
+      </section>
+    </main>
+    <footer><span>WORDWISE</span><span data-i18n="footerText">Маленькая практика — большой прогресс.</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

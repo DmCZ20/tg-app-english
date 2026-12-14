@@ -1,0 +1,23 @@
+{
+  "type": "reading",
+  "items": [
+    {
+      "id": "my-b1-lesson",
+      "title": { "en": "A day without a car", "ru": "День без автомобиля" },
+      "topic": { "en": "LIFESTYLE · ENVIRONMENT", "ru": "ОБРАЗ ЖИЗНИ · ЭКОЛОГИЯ" },
+      "text": {
+        "en": "Write a 120–180 word B1 reading text here. Use clear, natural English and a few useful expressions.",
+        "ru": "Здесь можно написать перевод текста или краткое пояснение на русском."
+      },
+      "words": [
+        ["convenient", "удобный", "easy or useful to use"],
+        ["traffic jam", "пробка", "a line of traffic that is moving slowly"],
+        ["reduce", "сокращать", "to make something smaller or less" ]
+      ],
+      "prompt": {
+        "en": "Could you travel without a car for a week? Why or why not?",
+        "ru": "Смогли бы вы неделю обходиться без автомобиля? Почему?"
+      }
+    }
+  ]
+}

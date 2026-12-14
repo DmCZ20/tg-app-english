@@ -1,0 +1,26 @@
+{
+  "type": "listening",
+  "items": [
+    {
+      "id": "my-listening-lesson",
+      "title": { "en": "A change of plans", "ru": "Изменение планов" },
+      "topic": { "en": "EVERYDAY ENGLISH · 2 MIN", "ru": "ПОВСЕДНЕВНЫЙ АНГЛИЙСКИЙ · 2 МИН" },
+      "text": {
+        "en": "Hi Sam, it's Alex. I'm afraid I can't make it to the restaurant tonight because my train is delayed. Could we meet tomorrow instead? There's a new café near the station that I've been meaning to try. Let me know if seven o'clock works for you.",
+        "ru": "Привет, Сэм, это Алекс. Боюсь, сегодня я не смогу прийти в ресторан, потому что мой поезд задерживается. Может, встретимся завтра? У станции есть новое кафе, куда я давно хотел зайти. Дай знать, подходит ли тебе семь часов."
+      },
+      "words": [
+        ["make it", "смочь прийти", "to be able to attend an event"],
+        ["delayed", "задержанный", "late or happening later than expected"],
+        ["mean to do", "собираться сделать", "to plan or intend to do something"]
+      ],
+      "question": { "en": "Why can't Alex meet tonight?", "ru": "Почему Алекс не может встретиться сегодня?" },
+      "options": [
+        { "en": "The train is delayed.", "ru": "Поезд задерживается." },
+        { "en": "The café is closed.", "ru": "Кафе закрыто." },
+        { "en": "Sam is busy.", "ru": "Сэм занят." }
+      ],
+      "answer": 0
+    }
+  ]
+}
