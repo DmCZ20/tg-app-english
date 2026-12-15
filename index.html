@@ -33,7 +33,7 @@
       </nav>
 
       <section class="panel active" id="panel-read">
-        <div class="section-heading"><div><p class="eyebrow" data-i18n="readEyebrow">READ · WRITE</p><h2 data-i18n="readHeading">Чтение и письмо</h2></div><span class="lesson-count" id="lessonCount">01 / 03</span></div>
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="readEyebrow">READ · WRITE</p><h2 data-i18n="readHeading">Чтение и письмо</h2></div><div class="section-actions"><label class="import-button" for="readingFile" data-i18n="importLesson">+ Добавить урок</label><input id="readingFile" type="file" accept=".json,application/json" hidden /><span class="lesson-count" id="lessonCount">01 / 03</span></div></div>
         <div class="lesson-layout">
           <aside class="lesson-list" id="readingLessons"></aside>
           <article class="lesson-card" id="readingContent"></article>
@@ -41,14 +41,14 @@
       </section>
 
       <section class="panel" id="panel-listen">
-        <div class="section-heading"><div><p class="eyebrow" data-i18n="listenEyebrow">LISTEN · UNDERSTAND</p><h2 data-i18n="listenHeading">Тренировка слуха</h2></div><span class="duration">5–8 MIN</span></div>
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="listenEyebrow">LISTEN · UNDERSTAND</p><h2 data-i18n="listenHeading">Тренировка слуха</h2></div><div class="section-actions"><label class="import-button" for="listeningFile" data-i18n="importLesson">+ Добавить урок</label><input id="listeningFile" type="file" accept=".json,application/json" hidden /><span class="duration">5–8 MIN</span></div></div>
         <div class="listen-layout"><aside class="lesson-list" id="listeningLessons"></aside><article class="lesson-card listening-card" id="listeningContent"></article></div>
       </section>
 
       <section class="panel" id="panel-reference">
-        <div class="section-heading"><div><p class="eyebrow" data-i18n="referenceEyebrow">KEEP IT HANDY</p><h2 data-i18n="referenceHeading">Шпаргалки</h2></div><label class="import-button" for="lessonFile" data-i18n="importLesson">+ Добавить урок</label><input id="lessonFile" type="file" accept=".json,application/json" hidden /></div>
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="referenceEyebrow">KEEP IT HANDY</p><h2 data-i18n="referenceHeading">Шпаргалки</h2></div><label class="import-button" for="lessonFile" data-i18n="importGuide">+ Добавить шпаргалку</label><input id="lessonFile" type="file" accept=".json,application/json" hidden /></div>
         <div class="reference-grid" id="referenceGrid"></div>
-        <div class="import-note" data-i18n="importNote">Загружайте уроки в формате JSON по шаблону из папки проекта.</div>
+        <div class="import-note" data-i18n="guideImportNote">Загрузите JSON-шпаргалку по шаблону lesson-template-guide.json. В карточке можно добавить таблицы.</div>
       </section>
 
       <section class="panel" id="panel-cards">
@@ -62,7 +62,7 @@
       <section class="panel" id="panel-progress">
         <div class="section-heading"><div><p class="eyebrow" data-i18n="progressEyebrow">YOUR LEARNING, AT A GLANCE</p><h2 data-i18n="progressHeading">Прогресс и слова</h2></div><button class="text-button" id="exportWords" data-i18n="exportWords">Экспорт слов ↓</button></div>
         <div class="stats-grid"><div class="stat-card"><span data-i18n="cardsLearned">Слов изучено по карточкам</span><strong id="learnedStat">0 / 0</strong></div><div class="stat-card"><span data-i18n="wordsSaved">Слов в словаре</span><strong id="wordsStat">0</strong></div><div class="stat-card"><span data-i18n="lessonsDone">Уроков завершено</span><strong id="completedStat">0</strong></div></div>
-        <div class="vocab-heading"><div><h3 data-i18n="vocabTitle">Мой словарь</h3><p data-i18n="vocabCopy">Сохраняйте слова во время занятий и возвращайтесь к ним.</p></div><button class="text-button" id="reviewWords" data-i18n="reviewWords">Повторить слова →</button></div>
+        <div class="vocab-heading"><div><h3 data-i18n="vocabTitle">Мой словарь</h3><p data-i18n="vocabCopy">Сохраняйте слова во время занятий и возвращайтесь к ним.</p></div><label class="import-button" for="wordsFile" data-i18n="importWords">+ Добавить слова</label><input id="wordsFile" type="file" accept=".json,application/json" hidden /></div>
         <div class="vocab-list" id="vocabList"></div>
       </section>
     </main>

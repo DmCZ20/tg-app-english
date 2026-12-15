@@ -3,11 +3,39 @@
   "items": [
     {
       "tag": "GRAMMAR · FIRST CONDITIONAL",
-      "title": { "en": "Talk about likely plans", "ru": "Говорим о вероятном будущем" },
+      "title": {
+        "en": "Talk about likely plans",
+        "ru": "Говорим о вероятном будущем"
+      },
       "body": {
-        "en": "Use if + present simple, then will + infinitive for a real future possibility: “If it rains, we’ll stay at home.” You can put the if-clause first or second.",
-        "ru": "Используйте if + present simple, затем will + начальную форму глагола для реальной возможности в будущем: «If it rains, we’ll stay at home». Придаточная часть с if может стоять в начале или в конце."
-      }
+        "en": "Use the first conditional for a real possibility in the future. The if-clause uses the present simple, and the main clause uses will + infinitive. You can put the if-clause first or second. When it comes first, use a comma between the clauses.\n\nExamples:\nIf it rains, we’ll stay at home.\nWe’ll stay at home if it rains.",
+        "ru": "Используйте First Conditional, чтобы говорить о реальной возможности в будущем. В части с if ставится Present Simple, а в главной части — will и начальная форма глагола. Придаточная часть может стоять в начале или в конце. Если она стоит первой, отделите её запятой.\n\nПримеры:\nIf it rains, we’ll stay at home.\nWe’ll stay at home if it rains."
+      },
+      "tables": [
+        {
+          "title": {
+            "en": "First conditional structure",
+            "ru": "Структура First Conditional"
+          },
+          "columns": [
+            { "en": "Part", "ru": "Часть" },
+            { "en": "Form", "ru": "Форма" },
+            { "en": "Example", "ru": "Пример" }
+          ],
+          "rows": [
+            [
+              { "en": "If-clause", "ru": "Часть с if" },
+              { "en": "if + present simple", "ru": "if + Present Simple" },
+              { "en": "If I have time", "ru": "If I have time" }
+            ],
+            [
+              { "en": "Main clause", "ru": "Главная часть" },
+              { "en": "will + infinitive", "ru": "will + начальная форма" },
+              { "en": "I’ll call you", "ru": "I’ll call you" }
+            ]
+          ]
+        }
+      ]
     }
   ]
 }
