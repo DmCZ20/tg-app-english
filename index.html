@@ -28,6 +28,7 @@
         <button class="tab active" data-tab="read" data-i18n="tabRead">Чтение и письмо</button>
         <button class="tab" data-tab="listen" data-i18n="tabListen">Аудирование</button>
         <button class="tab" data-tab="reference" data-i18n="tabReference">Шпаргалки</button>
+        <button class="tab" data-tab="cards" data-i18n="tabCards">Карточки</button>
         <button class="tab" data-tab="progress" data-i18n="tabProgress">Прогресс и слова</button>
       </nav>
 
@@ -50,9 +51,17 @@
         <div class="import-note" data-i18n="importNote">Загружайте уроки в формате JSON по шаблону из папки проекта.</div>
       </section>
 
+      <section class="panel" id="panel-cards">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="cardsEyebrow">WORD BY WORD</p><h2 data-i18n="cardsHeading">Карточки слов</h2></div><span class="lesson-count" id="cardCount">0 / 0</span></div>
+        <p class="cards-intro" data-i18n="cardsCopy">Вспомните значение или нажмите на карточку, чтобы перевернуть её.</p>
+        <div class="flashcard-wrap" id="flashcardWrap"></div>
+        <div class="card-controls" id="cardControls"></div>
+        <p class="swipe-hint" data-i18n="swipeHint">← Не помню · Помню →</p>
+      </section>
+
       <section class="panel" id="panel-progress">
         <div class="section-heading"><div><p class="eyebrow" data-i18n="progressEyebrow">YOUR LEARNING, AT A GLANCE</p><h2 data-i18n="progressHeading">Прогресс и слова</h2></div><button class="text-button" id="exportWords" data-i18n="exportWords">Экспорт слов ↓</button></div>
-        <div class="stats-grid"><div class="stat-card"><span data-i18n="lessonsDone">Уроков завершено</span><strong id="completedStat">0</strong></div><div class="stat-card"><span data-i18n="wordsSaved">Слов в словаре</span><strong id="wordsStat">0</strong></div><div class="stat-card"><span data-i18n="weeklyGoal">Цель на неделю</span><strong>3<span class="stat-unit" data-i18n="lessonsUnit">урока</span></strong></div></div>
+        <div class="stats-grid"><div class="stat-card"><span data-i18n="cardsLearned">Слов изучено по карточкам</span><strong id="learnedStat">0 / 0</strong></div><div class="stat-card"><span data-i18n="wordsSaved">Слов в словаре</span><strong id="wordsStat">0</strong></div><div class="stat-card"><span data-i18n="lessonsDone">Уроков завершено</span><strong id="completedStat">0</strong></div></div>
         <div class="vocab-heading"><div><h3 data-i18n="vocabTitle">Мой словарь</h3><p data-i18n="vocabCopy">Сохраняйте слова во время занятий и возвращайтесь к ним.</p></div><button class="text-button" id="reviewWords" data-i18n="reviewWords">Повторить слова →</button></div>
         <div class="vocab-list" id="vocabList"></div>
       </section>
